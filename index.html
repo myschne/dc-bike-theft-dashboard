@@ -32,6 +32,20 @@ small{display:block;font-weight:400;font-size:13px}
 .pin:hover,.active{background:#10383b}
 footer{align-items:start;flex-wrap:wrap}
 @media(max-width:760px){main{display:block}article{margin-bottom:14px}#map{height:370px}nav{flex-wrap:wrap;gap:6px}input{flex-basis:100%}section div{font-size:12px}b{font-size:26px}header{font-size:12px}strong{letter-spacing:0}body{padding:16px}}
+
+#ranking{padding:20px;margin-bottom:16px}
+h2{margin:0;font-size:22px;letter-spacing:-.03em}
+#bars{padding:0;list-style:none;margin:16px 0}
+#bars li{display:grid;grid-template-columns:28px 38% 1fr 36px;align-items:center;gap:10px;padding:9px 0;border-top:1px solid #edf1ef;font-size:14px}
+#bars em{font-style:normal;color:#56716e}
+#bars span{background:#e9f0ed;border-radius:5px}
+#bars span:before{content:"";display:block;background:#14746b;width:var(--width);height:16px;border-radius:5px}
+#bars output{text-align:right;font-weight:750}
+@media(max-width:650px){
+#bars li{grid-template-columns:22px 1fr 30px;gap:5px}
+#bars span{grid-column:2/4;grid-row:2}
+#bars span:before{height:10px}
+}
 </style>
 <header><strong><i>★ ★ ★</i>WASHINGTON, DC</strong><span id="stamp"></span></header>
 <h1>Bicycle theft reports</h1>
@@ -42,6 +56,13 @@ footer{align-items:start;flex-wrap:wrap}
 <article><aside>Approximate locations<button id="clear">All locations</button></aside><div id="map"></div></article>
 <article><aside id="count" aria-live="polite"></aside><div id="list"></div></article>
 </main>
+<article id="ranking" aria-labelledby="rankTitle">
+<h2 id="rankTitle">Reports by DC neighborhood cluster</h2>
+<p id="coverage"></p>
+<ol id="bars"></ol>
+<button id="expand" hidden></button>
+<p style="margin-top:12px">Bike Index often gives many reports in a ZIP code the same location. These approximate counts use <a href="https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Administrative_Other_Boundaries_WebMercator/MapServer/17">DC neighborhood clusters</a> and can misrepresent where thefts occurred. Each bar combines all neighborhoods listed.</p>
+</article>
 <footer><span>Tap a circle to zoom in or view reports. Counts group nearby reports at this zoom.</span><a href="https://bikeindex.org/">Source · Bike Index</a></footer>
 <script src="vendor/leaflet.js"></script>
 <script src="data.js"></script>
@@ -60,6 +81,41 @@ const tiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
 tiles.on('tileerror',()=>$('#clear').textContent='Map tiles unavailable · All locations')
 const markers=L.layerGroup().addTo(map)
 const search=$('input'),range=$('select'),list=$('#list')
+let expanded=false
+function drawRanking(results){
+ const counts=new Map()
+ let matched=0
+ for(const {neighborhood:name} of results){
+  if(!name)continue
+  counts.set(name,(counts.get(name)||0)+1)
+  matched++
+ }
+ const sorted=[...counts].sort(([a,x],[b,y])=>y-x||a.localeCompare(b))
+ $('#coverage').textContent=results.length?
+  matched+' of '+results.length+' displayed reports mapped to DC clusters · '+(results.length-matched)+' unmatched':
+  'No matching reports.'
+ const bars=$('#bars')
+ bars.replaceChildren()
+ let rank=0
+ sorted.forEach(([name,n],i)=>{
+  if(!i||sorted[i-1][1]!==n)rank=i+1
+  if(!expanded&&rank>10)return
+  const row=document.createElement('li')
+  const number=document.createElement('em')
+  number.textContent=rank
+  const bar=document.createElement('span')
+  bar.style.setProperty('--width',100*n/sorted[0][1]+'%')
+  const count=document.createElement('output')
+  count.textContent=n
+  row.append(number,name,bar,count)
+  bars.append(row)
+ })
+ const toggle=$('#expand')
+ toggle.hidden=sorted.length<=10||sorted[10][1]===sorted.at(-1)[1]&&sorted[9][1]===sorted[10][1]
+ toggle.textContent=expanded?'Show top 10':'Show all '+sorted.length+' clusters'
+ toggle.setAttribute('aria-expanded',String(expanded))
+ toggle.onclick=()=>{expanded=!expanded;drawRanking(results)}
+}
 let current=""
 map.on("zoomend",()=>render(current,false))
 function render(selected='',fit=true){
@@ -92,6 +148,7 @@ function render(selected='',fit=true){
  }
 
  const results=groups.get(selected)||filtered
+ drawRanking(results)
  $('#count').textContent=results.length+(selected?' at selected location':' matching reports')
  list.replaceChildren()
  list.scrollTop=0

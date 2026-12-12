@@ -10,7 +10,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black, Blue"
+   "colors": "Black, Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3554143,
@@ -21,7 +22,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 3552308,
@@ -32,7 +34,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Teal"
+   "colors": "Teal",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 3551887,
@@ -43,7 +46,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 3551515,
@@ -54,7 +58,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3548540,
@@ -65,7 +70,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3546651,
@@ -76,7 +82,8 @@ const snapshot = {
     38.86,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Historic Anacostia"
   },
   {
    "id": 3536343,
@@ -87,7 +94,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 3545726,
@@ -98,7 +106,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3549793,
@@ -109,7 +118,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3544361,
@@ -120,7 +130,8 @@ const snapshot = {
     38.87,
     -77.02
    ],
-   "colors": "Blue, Silver, gray or bare metal"
+   "colors": "Blue, Silver, gray or bare metal",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 3544783,
@@ -131,7 +142,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3510263,
@@ -142,7 +154,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": null
   },
   {
    "id": 3543980,
@@ -153,7 +166,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Teal"
+   "colors": "Teal",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3543186,
@@ -164,7 +178,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3402883,
@@ -175,7 +190,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Red, Black"
+   "colors": "Red, Black",
+   "neighborhood": null
   },
   {
    "id": 3252907,
@@ -186,7 +202,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3540065,
@@ -197,7 +214,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3539379,
@@ -208,7 +226,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 3544686,
@@ -219,7 +238,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 3538584,
@@ -230,7 +250,8 @@ const snapshot = {
     38.92,
     -76.97
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Woodridge, Fort Lincoln, Gateway"
   },
   {
    "id": 3537864,
@@ -241,7 +262,8 @@ const snapshot = {
     38.9,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal, Green, White"
+   "colors": "Silver, gray or bare metal, Green, White",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 3537668,
@@ -252,7 +274,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2835550,
@@ -263,7 +286,8 @@ const snapshot = {
     38.94,
     -76.99
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "North Michigan Park, Michigan Park, University Heights"
   },
   {
    "id": 3236177,
@@ -274,7 +298,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3539063,
@@ -285,7 +310,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 3534639,
@@ -296,7 +322,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3534833,
@@ -307,7 +334,8 @@ const snapshot = {
     38.94,
     -77.1
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 3524804,
@@ -318,7 +346,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3518728,
@@ -329,7 +358,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "White, Blue"
+   "colors": "White, Blue",
+   "neighborhood": null
   },
   {
    "id": 3518989,
@@ -340,7 +370,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 3515898,
@@ -351,7 +382,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 3517137,
@@ -362,7 +394,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3517001,
@@ -373,7 +406,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 3517003,
@@ -384,7 +418,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 3517002,
@@ -395,7 +430,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 3507032,
@@ -406,7 +442,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3499980,
@@ -417,7 +454,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3499970,
@@ -428,7 +466,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3499969,
@@ -439,7 +478,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3499964,
@@ -450,7 +490,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3519286,
@@ -461,7 +502,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Blue, Black"
+   "colors": "Blue, Black",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 3496705,
@@ -472,7 +514,8 @@ const snapshot = {
     38.92,
     -76.97
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Woodridge, Fort Lincoln, Gateway"
   },
   {
    "id": 3496388,
@@ -483,7 +526,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3496393,
@@ -494,7 +538,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3496390,
@@ -505,7 +550,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3496380,
@@ -516,7 +562,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3513673,
@@ -527,7 +574,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": null
   },
   {
    "id": 3496627,
@@ -538,7 +586,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3489144,
@@ -549,7 +598,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 3488843,
@@ -560,7 +610,8 @@ const snapshot = {
     38.86,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Historic Anacostia"
   },
   {
    "id": 3489190,
@@ -571,7 +622,8 @@ const snapshot = {
     38.94,
     -76.99
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "North Michigan Park, Michigan Park, University Heights"
   },
   {
    "id": 3486729,
@@ -582,7 +634,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3486510,
@@ -593,7 +646,8 @@ const snapshot = {
     38.91,
     -77.07
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Georgetown, Burleith/Hillandale"
   },
   {
    "id": 3485510,
@@ -604,7 +658,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 3485311,
@@ -615,7 +670,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Green, Silver, gray or bare metal"
+   "colors": "Green, Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 3518370,
@@ -626,7 +682,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 3484084,
@@ -637,7 +694,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 3481662,
@@ -648,7 +706,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 3480905,
@@ -659,7 +718,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Blue, Teal"
+   "colors": "Blue, Teal",
+   "neighborhood": null
   },
   {
    "id": 3477757,
@@ -670,7 +730,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 3470673,
@@ -681,7 +742,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": null
   },
   {
    "id": 3394901,
@@ -692,7 +754,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 3468142,
@@ -703,7 +766,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 3467795,
@@ -714,7 +778,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Black, Silver, gray or bare metal"
+   "colors": "Black, Silver, gray or bare metal",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 3467064,
@@ -725,7 +790,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Purple"
+   "colors": "Purple",
+   "neighborhood": null
   },
   {
    "id": 3465648,
@@ -736,7 +802,8 @@ const snapshot = {
     38.9,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 3463860,
@@ -747,7 +814,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 3456754,
@@ -758,7 +826,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3455208,
@@ -769,7 +838,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3456260,
@@ -780,7 +850,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 3453259,
@@ -791,7 +862,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3447026,
@@ -802,7 +874,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 3446399,
@@ -813,7 +886,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 3442379,
@@ -824,7 +898,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3441297,
@@ -835,7 +910,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3439509,
@@ -846,7 +922,8 @@ const snapshot = {
     38.94,
     -76.99
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "North Michigan Park, Michigan Park, University Heights"
   },
   {
    "id": 3454248,
@@ -857,7 +934,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 3439049,
@@ -868,7 +946,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 3439500,
@@ -879,7 +958,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3437957,
@@ -890,7 +970,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 3431576,
@@ -901,7 +982,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": null
   },
   {
    "id": 3431140,
@@ -912,7 +994,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3431105,
@@ -923,7 +1006,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black, Blue"
+   "colors": "Black, Blue",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2671896,
@@ -934,7 +1018,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 3425864,
@@ -945,7 +1030,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 3425189,
@@ -956,7 +1042,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3425186,
@@ -967,7 +1054,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3424613,
@@ -978,7 +1066,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 3415421,
@@ -989,7 +1078,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 3412554,
@@ -1000,7 +1090,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 3410472,
@@ -1011,7 +1102,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 3412927,
@@ -1022,7 +1114,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Silver, gray or bare metal, Orange"
+   "colors": "Silver, gray or bare metal, Orange",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 3407422,
@@ -1033,7 +1126,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3410223,
@@ -1044,7 +1138,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3404932,
@@ -1055,7 +1150,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 3365632,
@@ -1066,7 +1162,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Yellow or Gold, Stickers tape or other cover-up"
+   "colors": "Yellow or Gold, Stickers tape or other cover-up",
+   "neighborhood": null
   },
   {
    "id": 3394954,
@@ -1077,7 +1174,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3394121,
@@ -1088,7 +1186,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 3393957,
@@ -1099,7 +1198,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": null
   },
   {
    "id": 3413790,
@@ -1110,7 +1210,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 3386828,
@@ -1121,7 +1222,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2794746,
@@ -1132,7 +1234,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal, Black"
+   "colors": "Silver, gray or bare metal, Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2680592,
@@ -1143,7 +1246,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 3431862,
@@ -1154,7 +1258,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 3380545,
@@ -1165,7 +1270,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Teal"
+   "colors": "Teal",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 3374592,
@@ -1176,7 +1282,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 3373568,
@@ -1187,7 +1294,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 3362676,
@@ -1198,7 +1306,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 3365162,
@@ -1209,7 +1318,8 @@ const snapshot = {
     38.88,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Southwest Employment Area, Southwest/Waterfront, Fort McNair, Buzzard Point"
   },
   {
    "id": 3361840,
@@ -1220,7 +1330,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3361257,
@@ -1231,7 +1342,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Teal"
+   "colors": "Teal",
+   "neighborhood": null
   },
   {
    "id": 3359105,
@@ -1242,7 +1354,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3355977,
@@ -1253,7 +1366,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3355045,
@@ -1264,7 +1378,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black, White, Blue"
+   "colors": "Black, White, Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3354306,
@@ -1275,7 +1390,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 3354984,
@@ -1286,7 +1402,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3353164,
@@ -1297,7 +1414,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3352457,
@@ -1308,7 +1426,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 3351133,
@@ -1319,7 +1438,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 3347860,
@@ -1330,7 +1450,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": null
   },
   {
    "id": 3338709,
@@ -1341,7 +1462,8 @@ const snapshot = {
     38.89,
     -76.95
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "River Terrace, Benning, Greenway, Dupont Park"
   },
   {
    "id": 2866323,
@@ -1352,7 +1474,8 @@ const snapshot = {
     38.89,
     -76.95
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "River Terrace, Benning, Greenway, Dupont Park"
   },
   {
    "id": 3454541,
@@ -1363,7 +1486,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal, Red"
+   "colors": "Silver, gray or bare metal, Red",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 3286568,
@@ -1374,7 +1498,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": null
   },
   {
    "id": 3256177,
@@ -1385,7 +1510,8 @@ const snapshot = {
     38.87,
     -77.02
    ],
-   "colors": "Yellow or Gold, Teal"
+   "colors": "Yellow or Gold, Teal",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 3256205,
@@ -1396,7 +1522,8 @@ const snapshot = {
     38.87,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2555978,
@@ -1407,7 +1534,8 @@ const snapshot = {
     38.87,
     -77.02
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 3253947,
@@ -1418,7 +1546,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3251024,
@@ -1429,7 +1558,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3248876,
@@ -1440,7 +1570,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Brown"
+   "colors": "Brown",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2931221,
@@ -1451,7 +1582,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": null
   },
   {
    "id": 3231251,
@@ -1462,7 +1594,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 3228666,
@@ -1473,7 +1606,8 @@ const snapshot = {
     38.91,
     -77.07
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Georgetown, Burleith/Hillandale"
   },
   {
    "id": 3227367,
@@ -1484,7 +1618,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3227122,
@@ -1495,7 +1630,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3225248,
@@ -1506,7 +1642,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3223734,
@@ -1517,7 +1654,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3253434,
@@ -1528,7 +1666,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "Black, Brown"
+   "colors": "Black, Brown",
+   "neighborhood": null
   },
   {
    "id": 2741774,
@@ -1539,7 +1678,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 3225931,
@@ -1550,7 +1690,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3222565,
@@ -1561,7 +1702,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3221696,
@@ -1572,7 +1714,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3219694,
@@ -1583,7 +1726,8 @@ const snapshot = {
     38.87,
     -77.02
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 3224578,
@@ -1594,7 +1738,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3217396,
@@ -1605,7 +1750,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Brown"
+   "colors": "Brown",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3216080,
@@ -1616,7 +1762,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 3215877,
@@ -1627,7 +1774,8 @@ const snapshot = {
     38.94,
     -77.1
    ],
-   "colors": "Purple"
+   "colors": "Purple",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 3214184,
@@ -1638,7 +1786,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3212190,
@@ -1649,7 +1798,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3211974,
@@ -1660,7 +1810,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3212197,
@@ -1671,7 +1822,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Brown"
+   "colors": "Brown",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3205142,
@@ -1682,7 +1834,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 3205008,
@@ -1693,7 +1846,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Teal"
+   "colors": "Teal",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3205235,
@@ -1704,7 +1858,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 3205231,
@@ -1715,7 +1870,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 3203786,
@@ -1726,7 +1882,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 702128,
@@ -1737,7 +1894,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 3203508,
@@ -1748,7 +1906,8 @@ const snapshot = {
     38.94,
     -76.99
    ],
-   "colors": "Brown"
+   "colors": "Brown",
+   "neighborhood": "North Michigan Park, Michigan Park, University Heights"
   },
   {
    "id": 3207154,
@@ -1759,7 +1918,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3202874,
@@ -1770,7 +1930,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 3208163,
@@ -1781,7 +1942,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 3202372,
@@ -1792,7 +1954,8 @@ const snapshot = {
     38.94,
     -76.99
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "North Michigan Park, Michigan Park, University Heights"
   },
   {
    "id": 3198279,
@@ -1803,7 +1966,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black, Teal"
+   "colors": "Black, Teal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3202368,
@@ -1814,7 +1978,8 @@ const snapshot = {
     38.94,
     -76.99
    ],
-   "colors": "Black, White"
+   "colors": "Black, White",
+   "neighborhood": "North Michigan Park, Michigan Park, University Heights"
   },
   {
    "id": 3197725,
@@ -1825,7 +1990,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 3197738,
@@ -1836,7 +2002,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2630505,
@@ -1847,7 +2014,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 110854,
@@ -1858,7 +2026,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3203644,
@@ -1869,7 +2038,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 3188021,
@@ -1880,7 +2050,8 @@ const snapshot = {
     38.97,
     -77.06
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Hawthorne, Barnaby Woods, Chevy Chase"
   },
   {
    "id": 3187108,
@@ -1891,7 +2062,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2804629,
@@ -1902,7 +2074,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 3184167,
@@ -1913,7 +2086,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3181438,
@@ -1924,7 +2098,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 3179796,
@@ -1935,7 +2110,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3071358,
@@ -1946,7 +2122,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 3069416,
@@ -1957,7 +2134,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 3066639,
@@ -1968,7 +2146,8 @@ const snapshot = {
     38.92,
     -76.97
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Woodridge, Fort Lincoln, Gateway"
   },
   {
    "id": 3062562,
@@ -1979,7 +2158,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3061336,
@@ -1990,7 +2170,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Black, Teal"
+   "colors": "Black, Teal",
+   "neighborhood": null
   },
   {
    "id": 3067553,
@@ -2001,7 +2182,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "White, Orange"
+   "colors": "White, Orange",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2606009,
@@ -2012,7 +2194,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2930219,
@@ -2023,7 +2206,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 651093,
@@ -2034,7 +2218,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2927230,
@@ -2045,7 +2230,8 @@ const snapshot = {
     38.94,
     -76.99
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "North Michigan Park, Michigan Park, University Heights"
   },
   {
    "id": 2927229,
@@ -2056,7 +2242,8 @@ const snapshot = {
     38.94,
     -76.99
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "North Michigan Park, Michigan Park, University Heights"
   },
   {
    "id": 2927228,
@@ -2067,7 +2254,8 @@ const snapshot = {
     38.94,
     -76.99
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "North Michigan Park, Michigan Park, University Heights"
   },
   {
    "id": 1412757,
@@ -2078,7 +2266,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2866178,
@@ -2089,7 +2278,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2866037,
@@ -2100,7 +2290,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2866014,
@@ -2111,7 +2302,8 @@ const snapshot = {
     38.91,
     -77.07
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Georgetown, Burleith/Hillandale"
   },
   {
    "id": 2866088,
@@ -2122,7 +2314,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2866309,
@@ -2133,7 +2326,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2853356,
@@ -2144,7 +2338,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2852036,
@@ -2155,7 +2350,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 702180,
@@ -2166,7 +2362,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2847433,
@@ -2177,7 +2374,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2849242,
@@ -2188,7 +2386,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Orange, White"
+   "colors": "Orange, White",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2845821,
@@ -2199,7 +2398,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 2845765,
@@ -2210,7 +2410,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 2843997,
@@ -2221,7 +2422,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2846818,
@@ -2232,7 +2434,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2836108,
@@ -2243,7 +2446,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2834229,
@@ -2254,7 +2458,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2834147,
@@ -2265,7 +2470,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2832913,
@@ -2276,7 +2482,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 2935456,
@@ -2287,7 +2494,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 2827772,
@@ -2298,7 +2506,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Brown, Yellow or Gold"
+   "colors": "Brown, Yellow or Gold",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2825816,
@@ -2309,7 +2518,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2824106,
@@ -2320,7 +2530,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2823771,
@@ -2331,7 +2542,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Black, White"
+   "colors": "Black, White",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2822922,
@@ -2342,7 +2554,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Black, Silver, gray or bare metal"
+   "colors": "Black, Silver, gray or bare metal",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 2830373,
@@ -2353,7 +2566,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2822771,
@@ -2364,7 +2578,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2724320,
@@ -2375,7 +2590,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2823095,
@@ -2386,7 +2602,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 2774403,
@@ -2397,7 +2614,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": null
   },
   {
    "id": 2838267,
@@ -2408,7 +2626,8 @@ const snapshot = {
     38.84,
     -77.07
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": null
   },
   {
    "id": 2817259,
@@ -2419,7 +2638,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2817512,
@@ -2430,7 +2650,8 @@ const snapshot = {
     38.89,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2809222,
@@ -2441,7 +2662,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2809531,
@@ -2452,7 +2674,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2814823,
@@ -2463,7 +2686,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2802615,
@@ -2474,7 +2698,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 2802271,
@@ -2485,7 +2710,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 2802277,
@@ -2496,7 +2722,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 2798777,
@@ -2507,7 +2734,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2682358,
@@ -2518,7 +2746,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2796791,
@@ -2529,7 +2758,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "White, Red, Green"
+   "colors": "White, Red, Green",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2792442,
@@ -2540,7 +2770,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal, Red"
+   "colors": "Silver, gray or bare metal, Red",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 2791092,
@@ -2551,7 +2782,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2790640,
@@ -2562,7 +2794,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Black, Blue"
+   "colors": "Black, Blue",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2789462,
@@ -2573,7 +2806,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2781286,
@@ -2584,7 +2818,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2775412,
@@ -2595,7 +2830,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2773339,
@@ -2606,7 +2842,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 2766594,
@@ -2617,7 +2854,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": null
   },
   {
    "id": 2764815,
@@ -2628,7 +2866,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Silver, gray or bare metal, Orange"
+   "colors": "Silver, gray or bare metal, Orange",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 1080532,
@@ -2639,7 +2878,8 @@ const snapshot = {
     38.86,
     -77.1
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 2574541,
@@ -2650,7 +2890,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2761682,
@@ -2661,7 +2902,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2766553,
@@ -2672,7 +2914,8 @@ const snapshot = {
     38.9,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 2768352,
@@ -2683,7 +2926,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": null
   },
   {
    "id": 2759896,
@@ -2694,7 +2938,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Black, Silver, gray or bare metal"
+   "colors": "Black, Silver, gray or bare metal",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 3422779,
@@ -2705,7 +2950,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 2753782,
@@ -2716,7 +2962,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2752551,
@@ -2727,7 +2974,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2752109,
@@ -2738,7 +2986,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2745709,
@@ -2749,7 +2998,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2745671,
@@ -2760,7 +3010,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Purple"
+   "colors": "Purple",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2748462,
@@ -2771,7 +3022,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2744419,
@@ -2782,7 +3034,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2744423,
@@ -2793,7 +3046,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1653977,
@@ -2804,7 +3058,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": null
   },
   {
    "id": 2754539,
@@ -2815,7 +3070,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2741065,
@@ -2826,7 +3082,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 1189806,
@@ -2837,7 +3094,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": null
   },
   {
    "id": 2738322,
@@ -2848,7 +3106,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2736803,
@@ -2859,7 +3118,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": null
   },
   {
    "id": 2760353,
@@ -2870,7 +3130,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2735904,
@@ -2881,7 +3142,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2735283,
@@ -2892,7 +3154,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue, Black"
+   "colors": "Blue, Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2734784,
@@ -2903,7 +3166,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2731011,
@@ -2914,7 +3178,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Purple"
+   "colors": "Purple",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2730580,
@@ -2925,7 +3190,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2730444,
@@ -2936,7 +3202,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2729739,
@@ -2947,7 +3214,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Orange, Black"
+   "colors": "Orange, Black",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 1167063,
@@ -2958,7 +3226,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Red, Blue"
+   "colors": "Red, Blue",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 2727867,
@@ -2969,7 +3238,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2739032,
@@ -2980,7 +3250,8 @@ const snapshot = {
     38.97,
     -77.06
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Hawthorne, Barnaby Woods, Chevy Chase"
   },
   {
    "id": 2725168,
@@ -2991,7 +3262,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2724895,
@@ -3002,7 +3274,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2617626,
@@ -3013,7 +3286,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 2585894,
@@ -3024,7 +3298,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2724633,
@@ -3035,7 +3310,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2723360,
@@ -3046,7 +3322,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2722671,
@@ -3057,7 +3334,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2721749,
@@ -3068,7 +3346,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2720842,
@@ -3079,7 +3358,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": null
   },
   {
    "id": 1406897,
@@ -3090,7 +3370,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 2718403,
@@ -3101,7 +3382,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Black, Black"
+   "colors": "Black, Black",
+   "neighborhood": null
   },
   {
    "id": 2716195,
@@ -3112,7 +3394,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": null
   },
   {
    "id": 2716393,
@@ -3123,7 +3406,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2713961,
@@ -3134,7 +3418,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 2723878,
@@ -3145,7 +3430,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2712176,
@@ -3156,7 +3442,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Blue, Teal, Black"
+   "colors": "Blue, Teal, Black",
+   "neighborhood": null
   },
   {
    "id": 1301449,
@@ -3167,7 +3454,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2708008,
@@ -3178,7 +3466,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Black, Silver, gray or bare metal"
+   "colors": "Black, Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 2705858,
@@ -3189,7 +3478,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black, Blue"
+   "colors": "Black, Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2704085,
@@ -3200,7 +3490,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 2681195,
@@ -3211,7 +3502,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Blue, Green"
+   "colors": "Blue, Green",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2699143,
@@ -3222,7 +3514,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 2698290,
@@ -3233,7 +3526,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Yellow or Gold, Silver, gray or bare metal"
+   "colors": "Yellow or Gold, Silver, gray or bare metal",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2698836,
@@ -3244,7 +3538,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 1047138,
@@ -3255,7 +3550,8 @@ const snapshot = {
     38.94,
     -77.1
    ],
-   "colors": "White, Blue"
+   "colors": "White, Blue",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 2664369,
@@ -3266,7 +3562,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2694004,
@@ -3277,7 +3574,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2694578,
@@ -3288,7 +3586,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2694580,
@@ -3299,7 +3598,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2688549,
@@ -3310,7 +3610,8 @@ const snapshot = {
     38.89,
     -76.95
    ],
-   "colors": "Silver, gray or bare metal, Green"
+   "colors": "Silver, gray or bare metal, Green",
+   "neighborhood": "River Terrace, Benning, Greenway, Dupont Park"
   },
   {
    "id": 2688533,
@@ -3321,7 +3622,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 2685792,
@@ -3332,7 +3634,8 @@ const snapshot = {
     38.92,
     -76.97
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Woodridge, Fort Lincoln, Gateway"
   },
   {
    "id": 2685981,
@@ -3343,7 +3646,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2680812,
@@ -3354,7 +3658,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Teal, Green"
+   "colors": "Teal, Green",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2678209,
@@ -3365,7 +3670,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1504420,
@@ -3376,7 +3682,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2676898,
@@ -3387,7 +3694,8 @@ const snapshot = {
     38.89,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2682506,
@@ -3398,7 +3706,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2682501,
@@ -3409,7 +3718,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2674739,
@@ -3420,7 +3730,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2672284,
@@ -3431,7 +3742,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2670077,
@@ -3442,7 +3754,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Purple"
+   "colors": "Purple",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2668844,
@@ -3453,7 +3766,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2667397,
@@ -3464,7 +3778,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black, Yellow or Gold"
+   "colors": "Black, Yellow or Gold",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2665252,
@@ -3475,7 +3790,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 2663931,
@@ -3486,7 +3802,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Green, White, Blue"
+   "colors": "Green, White, Blue",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 939424,
@@ -3497,7 +3814,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2661913,
@@ -3508,7 +3826,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2659597,
@@ -3519,7 +3838,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2654715,
@@ -3530,7 +3850,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 2653512,
@@ -3541,7 +3862,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Teal, Yellow or Gold"
+   "colors": "Teal, Yellow or Gold",
+   "neighborhood": null
   },
   {
    "id": 2650159,
@@ -3552,7 +3874,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2649232,
@@ -3563,7 +3886,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 2649224,
@@ -3574,7 +3898,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 2649324,
@@ -3585,7 +3910,8 @@ const snapshot = {
     38.91,
     -77.12
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": null
   },
   {
    "id": 2645805,
@@ -3596,7 +3922,8 @@ const snapshot = {
     38.91,
     -77.07
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Georgetown, Burleith/Hillandale"
   },
   {
    "id": 2645514,
@@ -3607,7 +3934,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 986676,
@@ -3618,7 +3946,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2643391,
@@ -3629,7 +3958,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2642708,
@@ -3640,7 +3970,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2649926,
@@ -3651,7 +3982,8 @@ const snapshot = {
     38.94,
     -77.1
    ],
-   "colors": "Brown, Purple"
+   "colors": "Brown, Purple",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 1524696,
@@ -3662,7 +3994,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Black, Blue"
+   "colors": "Black, Blue",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 2640405,
@@ -3673,7 +4006,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2638442,
@@ -3684,7 +4018,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2635866,
@@ -3695,7 +4030,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2630504,
@@ -3706,7 +4042,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2644034,
@@ -3717,7 +4054,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 1575748,
@@ -3728,7 +4066,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Brown"
+   "colors": "Brown",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2689941,
@@ -3739,7 +4078,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 2635699,
@@ -3750,7 +4090,8 @@ const snapshot = {
     38.91,
     -77.07
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Georgetown, Burleith/Hillandale"
   },
   {
    "id": 2623499,
@@ -3761,7 +4102,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2623498,
@@ -3772,7 +4114,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2623859,
@@ -3783,7 +4126,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2622509,
@@ -3794,7 +4138,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal, Orange"
+   "colors": "Silver, gray or bare metal, Orange",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 2620420,
@@ -3805,7 +4150,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2619587,
@@ -3816,7 +4162,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Teal"
+   "colors": "Teal",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2618579,
@@ -3827,7 +4174,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 2622270,
@@ -3838,7 +4186,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue, White"
+   "colors": "Blue, White",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2617974,
@@ -3849,7 +4198,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 2617829,
@@ -3860,7 +4210,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 2606316,
@@ -3871,7 +4222,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": null
   },
   {
    "id": 2606798,
@@ -3882,7 +4234,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Purple"
+   "colors": "Purple",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2601242,
@@ -3893,7 +4246,8 @@ const snapshot = {
     38.94,
     -76.97
    ],
-   "colors": "Black, White"
+   "colors": "Black, White",
+   "neighborhood": "Woodridge, Fort Lincoln, Gateway"
   },
   {
    "id": 2600335,
@@ -3904,7 +4258,8 @@ const snapshot = {
     38.84,
     -77.07
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": null
   },
   {
    "id": 2598885,
@@ -3915,7 +4270,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 2564426,
@@ -3926,7 +4282,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2594077,
@@ -3937,7 +4294,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2594080,
@@ -3948,7 +4306,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2594010,
@@ -3959,7 +4318,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Black, Silver, gray or bare metal"
+   "colors": "Black, Silver, gray or bare metal",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2600667,
@@ -3970,7 +4330,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal, Red"
+   "colors": "Silver, gray or bare metal, Red",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2590719,
@@ -3981,7 +4342,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2587846,
@@ -3992,7 +4354,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 2586747,
@@ -4003,7 +4366,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2585963,
@@ -4014,7 +4378,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Yellow or Gold, Stickers tape or other cover-up"
+   "colors": "Yellow or Gold, Stickers tape or other cover-up",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2584989,
@@ -4025,7 +4390,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2780663,
@@ -4036,7 +4402,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2646306,
@@ -4047,7 +4414,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2581950,
@@ -4058,7 +4426,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal, Stickers tape or other cover-up"
+   "colors": "Silver, gray or bare metal, Stickers tape or other cover-up",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2581190,
@@ -4069,7 +4438,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal, Blue"
+   "colors": "Silver, gray or bare metal, Blue",
+   "neighborhood": null
   },
   {
    "id": 2579704,
@@ -4080,7 +4450,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 2579295,
@@ -4091,7 +4462,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2579494,
@@ -4102,7 +4474,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2578297,
@@ -4113,7 +4486,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 2578029,
@@ -4124,7 +4498,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2576346,
@@ -4135,7 +4510,8 @@ const snapshot = {
     38.87,
     -77.02
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2576325,
@@ -4146,7 +4522,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2576267,
@@ -4157,7 +4534,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2576134,
@@ -4168,7 +4546,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal, Red"
+   "colors": "Silver, gray or bare metal, Red",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2575586,
@@ -4179,7 +4558,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2575298,
@@ -4190,7 +4570,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2573068,
@@ -4201,7 +4582,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Black, Silver, gray or bare metal"
+   "colors": "Black, Silver, gray or bare metal",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 1348968,
@@ -4212,7 +4594,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2571761,
@@ -4223,7 +4606,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 1432317,
@@ -4234,7 +4618,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2573095,
@@ -4245,7 +4630,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue, Black"
+   "colors": "Blue, Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2571801,
@@ -4256,7 +4642,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": null
   },
   {
    "id": 2570902,
@@ -4267,7 +4654,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2576698,
@@ -4278,7 +4666,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Red, Black"
+   "colors": "Red, Black",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2569208,
@@ -4289,7 +4678,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2569110,
@@ -4300,7 +4690,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2568798,
@@ -4311,7 +4702,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2568203,
@@ -4322,7 +4714,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Green, Black"
+   "colors": "Green, Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2567708,
@@ -4333,7 +4726,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 2568100,
@@ -4344,7 +4738,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 2566216,
@@ -4355,7 +4750,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Teal"
+   "colors": "Teal",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2566118,
@@ -4366,7 +4762,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2565435,
@@ -4377,7 +4774,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1444810,
@@ -4388,7 +4786,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2565375,
@@ -4399,7 +4798,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2565490,
@@ -4410,7 +4810,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Black, Blue"
+   "colors": "Black, Blue",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2564151,
@@ -4421,7 +4822,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2563934,
@@ -4432,7 +4834,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": null
   },
   {
    "id": 2563932,
@@ -4443,7 +4846,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1546916,
@@ -4454,7 +4858,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Black, Blue"
+   "colors": "Black, Blue",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 2561492,
@@ -4465,7 +4870,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 2560533,
@@ -4476,7 +4882,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2559817,
@@ -4487,7 +4894,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 2559868,
@@ -4498,7 +4906,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Purple"
+   "colors": "Purple",
+   "neighborhood": null
   },
   {
    "id": 2559741,
@@ -4509,7 +4918,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2559740,
@@ -4520,7 +4930,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2560043,
@@ -4531,7 +4942,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2558565,
@@ -4542,7 +4954,8 @@ const snapshot = {
     38.89,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2567069,
@@ -4553,7 +4966,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1680609,
@@ -4564,7 +4978,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 1025732,
@@ -4575,7 +4990,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2553997,
@@ -4586,7 +5002,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Purple, Orange"
+   "colors": "Purple, Orange",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2553545,
@@ -4597,7 +5014,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 1517618,
@@ -4608,7 +5026,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2546857,
@@ -4619,7 +5038,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black, Orange"
+   "colors": "Black, Orange",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2545883,
@@ -4630,7 +5050,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2544997,
@@ -4641,7 +5062,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 2537426,
@@ -4652,7 +5074,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 2537273,
@@ -4663,7 +5086,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2536128,
@@ -4674,7 +5098,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 1357045,
@@ -4685,7 +5110,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2552682,
@@ -4696,7 +5122,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": null
   },
   {
    "id": 1704285,
@@ -4707,7 +5134,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 1703040,
@@ -4718,7 +5146,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1698311,
@@ -4729,7 +5158,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Purple, Stickers tape or other cover-up"
+   "colors": "Purple, Stickers tape or other cover-up",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1697106,
@@ -4740,7 +5170,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1697100,
@@ -4751,7 +5182,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1697020,
@@ -4762,7 +5194,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 2537278,
@@ -4773,7 +5206,8 @@ const snapshot = {
     38.89,
     -77.0
    ],
-   "colors": "Brown"
+   "colors": "Brown",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 1696214,
@@ -4784,7 +5218,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 1696032,
@@ -4795,7 +5230,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 1694911,
@@ -4806,7 +5242,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 2567326,
@@ -4817,7 +5254,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Teal"
+   "colors": "Teal",
+   "neighborhood": null
   },
   {
    "id": 1693973,
@@ -4828,7 +5266,8 @@ const snapshot = {
     38.89,
     -77.03
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 1692857,
@@ -4839,7 +5278,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1692892,
@@ -4850,7 +5290,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1692984,
@@ -4861,7 +5302,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 1691457,
@@ -4872,7 +5314,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 1690776,
@@ -4883,7 +5326,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 1689747,
@@ -4894,7 +5338,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1689664,
@@ -4905,7 +5350,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Black, Red"
+   "colors": "Black, Red",
+   "neighborhood": null
   },
   {
    "id": 1689646,
@@ -4916,7 +5362,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1207562,
@@ -4927,7 +5374,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 1696381,
@@ -4938,7 +5386,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 2566723,
@@ -4949,7 +5398,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 1685588,
@@ -4960,7 +5410,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1685486,
@@ -4971,7 +5422,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 1691808,
@@ -4982,7 +5434,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 1684480,
@@ -4993,7 +5446,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1685531,
@@ -5004,7 +5458,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1685165,
@@ -5015,7 +5470,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 1683161,
@@ -5026,7 +5482,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 1698337,
@@ -5037,7 +5494,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Pink"
+   "colors": "Pink",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1682249,
@@ -5048,7 +5506,8 @@ const snapshot = {
     38.95,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Brightwood Park, Crestwood, Petworth"
   },
   {
    "id": 1683212,
@@ -5059,7 +5518,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 1682265,
@@ -5070,7 +5530,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 1681762,
@@ -5081,7 +5542,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Brown"
+   "colors": "Brown",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 1654603,
@@ -5092,7 +5554,8 @@ const snapshot = {
     38.92,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Howard University, Le Droit Park, Cardozo/Shaw"
   },
   {
    "id": 1678826,
@@ -5103,7 +5566,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1677543,
@@ -5114,7 +5578,8 @@ const snapshot = {
     38.87,
     -77.02
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 1677130,
@@ -5125,7 +5590,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1676425,
@@ -5136,7 +5602,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 1676129,
@@ -5147,7 +5614,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1677059,
@@ -5158,7 +5626,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 1675288,
@@ -5169,7 +5638,8 @@ const snapshot = {
     38.87,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 1680332,
@@ -5180,7 +5650,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1048805,
@@ -5191,7 +5662,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1672449,
@@ -5202,7 +5674,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Brown, Black"
+   "colors": "Brown, Black",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 1676169,
@@ -5213,7 +5686,8 @@ const snapshot = {
     38.88,
     -77.09
    ],
-   "colors": "Pink"
+   "colors": "Pink",
+   "neighborhood": null
   },
   {
    "id": 1671535,
@@ -5224,7 +5698,8 @@ const snapshot = {
     38.89,
     -76.95
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "River Terrace, Benning, Greenway, Dupont Park"
   },
   {
    "id": 1353910,
@@ -5235,7 +5710,8 @@ const snapshot = {
     38.89,
     -77.04
    ],
-   "colors": "Teal"
+   "colors": "Teal",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 1671372,
@@ -5246,7 +5722,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1669352,
@@ -5257,7 +5734,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Purple"
+   "colors": "Purple",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1665885,
@@ -5268,7 +5746,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1665505,
@@ -5279,7 +5758,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1664193,
@@ -5290,7 +5770,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Pink"
+   "colors": "Pink",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1663903,
@@ -5301,7 +5782,8 @@ const snapshot = {
     38.9,
     -77.03
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Downtown, Chinatown, Penn Quarters, Mount Vernon Square, North Capitol Street"
   },
   {
    "id": 1663911,
@@ -5312,7 +5794,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 1663374,
@@ -5323,7 +5806,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Black, Purple"
+   "colors": "Black, Purple",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 1662597,
@@ -5334,7 +5818,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 1661933,
@@ -5345,7 +5830,8 @@ const snapshot = {
     38.86,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Historic Anacostia"
   },
   {
    "id": 1661930,
@@ -5356,7 +5842,8 @@ const snapshot = {
     38.86,
     -76.98
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Historic Anacostia"
   },
   {
    "id": 1661866,
@@ -5367,7 +5854,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1663192,
@@ -5378,7 +5866,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1656856,
@@ -5389,7 +5878,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 1656243,
@@ -5400,7 +5890,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 1656404,
@@ -5411,7 +5902,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 1654382,
@@ -5422,7 +5914,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1657900,
@@ -5433,7 +5926,8 @@ const snapshot = {
     38.92,
     -77.09
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 2653136,
@@ -5444,7 +5938,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "White"
+   "colors": "White",
+   "neighborhood": null
   },
   {
    "id": 1655817,
@@ -5455,7 +5950,8 @@ const snapshot = {
     38.9,
     -77.06
    ],
-   "colors": "Purple, White"
+   "colors": "Purple, White",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 1221188,
@@ -5466,7 +5962,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 1652100,
@@ -5477,7 +5974,8 @@ const snapshot = {
     38.94,
     -77.1
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Spring Valley, Palisades, Wesley Heights, Foxhall Crescent, Foxhall Village, Georgetown Reservoir"
   },
   {
    "id": 657932,
@@ -5488,7 +5986,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 1649762,
@@ -5499,7 +5998,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1648759,
@@ -5510,7 +6010,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 1648927,
@@ -5521,7 +6022,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 1648535,
@@ -5532,7 +6034,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1654372,
@@ -5543,7 +6046,8 @@ const snapshot = {
     38.94,
     -76.99
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "North Michigan Park, Michigan Park, University Heights"
   },
   {
    "id": 1645614,
@@ -5554,7 +6058,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black, Blue"
+   "colors": "Black, Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1643882,
@@ -5565,7 +6070,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1643074,
@@ -5576,7 +6082,8 @@ const snapshot = {
     38.86,
     -77.1
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 1640094,
@@ -5587,7 +6094,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1575945,
@@ -5598,7 +6106,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Teal"
+   "colors": "Teal",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 1640180,
@@ -5609,7 +6118,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1640174,
@@ -5620,7 +6130,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Purple"
+   "colors": "Purple",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1640170,
@@ -5631,7 +6142,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1640162,
@@ -5642,7 +6154,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1640047,
@@ -5653,7 +6166,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Teal"
+   "colors": "Teal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1575107,
@@ -5664,7 +6178,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1575070,
@@ -5675,7 +6190,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1640186,
@@ -5686,7 +6202,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black, Silver, gray or bare metal"
+   "colors": "Black, Silver, gray or bare metal",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 1640189,
@@ -5697,7 +6214,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 1574195,
@@ -5708,7 +6226,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Green"
+   "colors": "Green",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1572600,
@@ -5719,7 +6238,8 @@ const snapshot = {
     38.88,
     -76.99
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Capitol Hill, Lincoln Park"
   },
   {
    "id": 1572434,
@@ -5730,7 +6250,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1574936,
@@ -5741,7 +6262,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 1570279,
@@ -5752,7 +6274,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "White, Silver, gray or bare metal"
+   "colors": "White, Silver, gray or bare metal",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 1642465,
@@ -5763,7 +6286,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1567492,
@@ -5774,7 +6298,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1570256,
@@ -5785,7 +6310,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 1564636,
@@ -5796,7 +6322,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 1564936,
@@ -5807,7 +6334,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1562619,
@@ -5818,7 +6346,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Orange"
+   "colors": "Orange",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1563201,
@@ -5829,7 +6358,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 1561490,
@@ -5840,7 +6370,8 @@ const snapshot = {
     38.91,
     -77.02
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Shaw, Logan Circle"
   },
   {
    "id": 3480322,
@@ -5851,7 +6382,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Yellow or Gold"
+   "colors": "Yellow or Gold",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 1561520,
@@ -5862,7 +6394,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Black, Yellow or Gold"
+   "colors": "Black, Yellow or Gold",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 1560731,
@@ -5873,7 +6406,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": null
   },
   {
    "id": 1559010,
@@ -5884,7 +6418,8 @@ const snapshot = {
     38.92,
     -77.04
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": "Kalorama Heights, Adams Morgan, Lanier Heights"
   },
   {
    "id": 1556840,
@@ -5895,7 +6430,8 @@ const snapshot = {
     38.91,
     -76.98
    ],
-   "colors": "Brown"
+   "colors": "Brown",
+   "neighborhood": "Ivy City, Arboretum, Trinidad, Carver Langston"
   },
   {
    "id": 1556189,
@@ -5906,7 +6442,8 @@ const snapshot = {
     38.91,
     -77.04
    ],
-   "colors": "Blue"
+   "colors": "Blue",
+   "neighborhood": "Dupont Circle, Connecticut Avenue/K Street"
   },
   {
    "id": 1555825,
@@ -5917,7 +6454,8 @@ const snapshot = {
     38.93,
     -77.03
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "Columbia Heights, Mt. Pleasant, Pleasant Plains, Park View"
   },
   {
    "id": 1560060,
@@ -5928,7 +6466,8 @@ const snapshot = {
     38.85,
     -77.04
    ],
-   "colors": "White, Silver, gray or bare metal"
+   "colors": "White, Silver, gray or bare metal",
+   "neighborhood": null
   },
   {
    "id": 1432827,
@@ -5939,7 +6478,8 @@ const snapshot = {
     38.95,
     -77.06
    ],
-   "colors": "Silver, gray or bare metal"
+   "colors": "Silver, gray or bare metal",
+   "neighborhood": "North Cleveland Park, Forest Hills, Van Ness"
   },
   {
    "id": 3380723,
@@ -5950,7 +6490,8 @@ const snapshot = {
     38.87,
     -77.02
    ],
-   "colors": "Black"
+   "colors": "Black",
+   "neighborhood": "National Mall, Potomac River"
   },
   {
    "id": 2820289,
@@ -5961,7 +6502,8 @@ const snapshot = {
     38.89,
     -77.07
    ],
-   "colors": "Red"
+   "colors": "Red",
+   "neighborhood": null
   }
  ]
 };

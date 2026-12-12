@@ -1,3 +1,4 @@
+from neighborhoods import neighborhood
 import datetime as dt
 import json
 from pathlib import Path
@@ -21,7 +22,7 @@ for page in range(1, 7):
             continue
         day = dt.datetime.fromtimestamp(b['date_stolen'], zone).date().isoformat()
         records[b['id']] = dict(id=int(b['id']), day=day, title=b['title'] or 'Unknown bicycle',
-            place=b['stolen_location'] or 'Location unavailable', point=b['stolen_coordinates'],
+            place=b['stolen_location'] or 'Location unavailable', point=b["stolen_coordinates"], neighborhood=neighborhood(lat, lon),
             colors=', '.join(b['frame_colors']))
 if not records:
     raise ValueError('Empty snapshot')
