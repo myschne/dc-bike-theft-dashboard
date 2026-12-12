@@ -65,10 +65,11 @@ h2{margin:0;font-size:22px;letter-spacing:-.03em}
 </article>
 <footer><span>Tap a circle to zoom in or view reports. Counts group nearby reports at this zoom.</span><a href="https://bikeindex.org/">Source · Bike Index</a></footer>
 <script src="vendor/leaflet.js"></script>
-<script src="data.js"></script>
+<script src="data.js?v=clusters-1"></script>
 <script>
 const $=s=>document.querySelector(s)
 const {rows,date}=snapshot
+const hasClusters=rows.some(r=>Object.hasOwn(r,"neighborhood"))
 const recent=(r,n)=>!n || (Date.parse(date)-Date.parse(r.day))/86400000<n
 $('#stamp').textContent='Snapshot · '+date
 $('#total').textContent=rows.length
@@ -83,6 +84,10 @@ const markers=L.layerGroup().addTo(map)
 const search=$('input'),range=$('select'),list=$('#list')
 let expanded=false
 function drawRanking(results){
+ if(!hasClusters){
+  $("#coverage").textContent="Neighborhood data unavailable. Reload the page to update the snapshot."
+  return
+ }
  const counts=new Map()
  let matched=0
  for(const {neighborhood:name} of results){
